@@ -13,17 +13,17 @@ The Blog Image Generator user interface is split between two main sections:
 
 The Headline section includes controls for the text content, text Size, text Color, Horizontal and Vertical Position.
 
-![keitaroinc github io_blog-image-generator_ (1)](https://github.com/keitaroinc/blog-image-generator/assets/359855/edace11e-ace9-4974-8730-46df354d2e50)
+![keitaroinc github io_blog-image-generator_headline](https://github.com/keitaroinc/blog-image-generator/assets/359855/fa300a3e-bf68-4172-8589-804664d2ae74)
 
 The headline text can be modified by changing the content of the text input field.
 
 Size, Horizontal Position and Vertical Position controls are represented as range inputs. These can be modified by sliding the range point across the track. Each control is preset to a default value and the value can be changed within a predefined set of values.
 
-The Color control is provided by the browser color control and may vary depending on the operating system or browser used. 
+The Color control is provided by the browser color control and may vary depending on the operating system or browser used. The Color control is activated on click. 
 
 # Border
 
-todo
+![keitaroinc github io_blog-image-generator_border](https://github.com/keitaroinc/blog-image-generator/assets/359855/6aa175ea-8037-4461-82af-0ae585f7a6ba)
 
 # Background
 
@@ -41,4 +41,10 @@ todo
 
 todo
 
+# Aspect Ratio
+
+todo
+
 # Download
+
+todo
