@@ -23,7 +23,13 @@ The Color control is provided by the browser color control and may vary dependin
 
 # Border
 
+The Border section allows for setting an otter border to the image. The Border sections includes a control for the Border Width and Color.
+
+The Border Width control is represented as a range input. The value can be changed within a predefined set of values.
+
 ![keitaroinc github io_blog-image-generator_border](https://github.com/keitaroinc/blog-image-generator/assets/359855/6aa175ea-8037-4461-82af-0ae585f7a6ba)
+
+The Color control is provided by the browser color control and may vary depending on the operating system or browser used. The Color control is activated on click. 
 
 # Background
 
