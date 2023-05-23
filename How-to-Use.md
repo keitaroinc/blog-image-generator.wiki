@@ -1,4 +1,6 @@
-Blog Image Generator (BIG) by Keitaro was designed to be very easy to use. Read along if you'd like to find out more about the existing User Interface controls and all of the available options.
+Blog Image Generator (BIG) by Keitaro was designed to be very easy to use.
+
+Read along if you'd like to find out more about the existing User Interface controls and all of the available options.
 
 ![keitaroinc github io_blog-image-generator_](https://github.com/keitaroinc/blog-image-generator/assets/359855/84e57803-1339-4c18-86fa-2595419d890d)
 
@@ -33,11 +35,13 @@ The Color control is provided by the browser color control and may vary dependin
 
 # Background
 
-todo
+![keitaroinc github io_blog-image-generator_background](https://github.com/keitaroinc/blog-image-generator/assets/359855/40e89a9e-8c62-4f92-a158-d9727f282ba8)
+
+> Background image by [Sean Sinclair](https://unsplash.com/@seanwsinclair)
 
 # Gradient
 
-todo
+![keitaroinc github io_blog-image-generator_gradient](https://github.com/keitaroinc/blog-image-generator/assets/359855/280e6013-fd8d-4e47-bba6-0176454124b9)
 
 # Icon
 
