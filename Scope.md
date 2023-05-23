@@ -1,5 +1,3 @@
-# Scope
-
 ## Background
 
 Creating new blog images for social media in a standardized way is often a cumbersome task. It takes a lot of time to come up with a fresh idea every single time when creation starts from scratch. This process can be vastly improved by introducing a UI tool for image content creation.
