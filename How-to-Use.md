@@ -35,6 +35,8 @@ The Color control is provided by the browser color control and may vary dependin
 
 # Background
 
+The Color control is provided by the browser color control and may vary depending on the operating system or browser used. The Color control is activated on click.
+
 ![keitaroinc github io_blog-image-generator_background](https://github.com/keitaroinc/blog-image-generator/assets/359855/40e89a9e-8c62-4f92-a158-d9727f282ba8)
 
 > Background image by [Sean Sinclair](https://unsplash.com/@seanwsinclair)
@@ -45,11 +47,11 @@ The Color control is provided by the browser color control and may vary dependin
 
 # Icon
 
-todo
+![localhost_3000_blog-image-generator](https://github.com/keitaroinc/blog-image-generator/assets/359855/ea15448a-9164-4734-bd4b-a7d60d58a188)
 
 # Keitaro Logo
 
-todo
+![localhost_3000_blog-image-generator (1)](https://github.com/keitaroinc/blog-image-generator/assets/359855/ef0727e2-96f2-47db-a523-06dbc88663bf)
 
 # Aspect Ratio
 
