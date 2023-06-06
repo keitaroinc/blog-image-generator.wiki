@@ -37,6 +37,8 @@ The Color control is provided by the browser color control and may vary dependin
 
 The Background section includes controls for the background color and background image. Once an image is dropped within the placeholder, the background image controls for Horizontal Position, Vertical Position, Scale and Blur are revealed.
 
+The Horizontal Position, Vertical Position, Scale and Blur control are represented as range inputs. The value can be changed within a predefined set of values.
+
 The Color control is provided by the browser color control and may vary depending on the operating system or browser used. The Color control is activated on click.
 
 ![keitaroinc github io_blog-image-generator_background](https://github.com/keitaroinc/blog-image-generator/assets/359855/40e89a9e-8c62-4f92-a158-d9727f282ba8)
