@@ -51,6 +51,12 @@ The Color control is provided by the browser color control and may vary dependin
 
 # Icon
 
+The Icon section includes controls for the icon background color and icon image. Once an image is dropped within the placeholder, the icon image controls for Scale, Padding, Horizontal Position and Vertical Position are revealed.
+
+The Scale, Padding, Horizontal Position and Vertical Position control are represented as range inputs. The value can be changed within a predefined set of values.
+
+The Color control is provided by the browser color control and may vary depending on the operating system or browser used. The Color control is activated on click.
+
 ![localhost_3000_blog-image-generator](https://github.com/keitaroinc/blog-image-generator/assets/359855/ea15448a-9164-4734-bd4b-a7d60d58a188)
 
 # Keitaro Logo
