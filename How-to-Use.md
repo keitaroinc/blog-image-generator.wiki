@@ -89,6 +89,8 @@ The Preview Section includes an Aspect Ratio control represented as a select con
 
 # Download
 
-The Preview Section includes a Download button. The user is able two select between PNG and JPG value. The default action triggers Download PNG.
+The Preview Section includes a Download button, which makes an exact copy of the screen rendering in the form of an image file.
+
+The user is able two select between PNG and JPG value. The default action triggers Download PNG.
 
 ![Screenshot from 2023-06-07 09-35-27](https://github.com/keitaroinc/blog-image-generator/assets/359855/27760618-53af-4630-9e3d-0aa0dc9fd2e0)
