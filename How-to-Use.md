@@ -37,7 +37,7 @@ The Color control is provided by the browser color control and may vary dependin
 
 The Background section includes controls for the background color and background image. Once an image is dropped within the placeholder, the background image controls for Horizontal Position, Vertical Position, Scale and Blur are revealed.
 
-The Horizontal Position, Vertical Position, Scale and Blur control are represented as range inputs. The value can be changed within a predefined set of values.
+The Horizontal Position, Vertical Position, Scale and Blur controls are represented as range inputs. The value can be changed within a predefined set of values.
 
 The Color control is provided by the browser color control and may vary depending on the operating system or browser used. The Color control is activated on click.
 
@@ -53,7 +53,7 @@ Each Gradient item includes controls for the gradient colors, Scale, Rotation, O
 
 The Color control is provided by the browser color control and may vary depending on the operating system or browser used. The Color control is activated on click.
 
-The Scale, Rotation and Opacity control are represented as range inputs. The value can be changed within a predefined set of values.
+The Scale, Rotation and Opacity controls are represented as range inputs. The value can be changed within a predefined set of values.
 
 The Gradient Type and Blending Mode control are represented as select inputs. The value can be changed within a predefined set of values.
 
@@ -63,13 +63,21 @@ The Gradient Type and Blending Mode control are represented as select inputs. Th
 
 The Icon section includes controls for the icon background color and icon image. Once an image is dropped within the placeholder, the icon image controls for Scale, Padding, Horizontal Position and Vertical Position are revealed.
 
-The Scale, Padding, Horizontal Position and Vertical Position control are represented as range inputs. The value can be changed within a predefined set of values.
+The Scale, Padding, Horizontal Position and Vertical Position controls are represented as range inputs. The value can be changed within a predefined set of values.
 
 The Color control is provided by the browser color control and may vary depending on the operating system or browser used. The Color control is activated on click.
 
 ![localhost_3000_blog-image-generator](https://github.com/keitaroinc/blog-image-generator/assets/359855/ea15448a-9164-4734-bd4b-a7d60d58a188)
 
 # Keitaro Logo
+
+The Keitaro Logo section includes controls for the Type, Horizontal and Vertical Position of the Keitaro logo.
+
+There is also a logo title input for adding short messages above the logo, such as: 'CKAN Extension by', 'Powered by', 'Enabled by', 'Supported by' etc. The Logo Title also has a color control.
+
+The Opacity, Horizontal Position and Vertical Position controls are represented as range inputs. The value can be changed within a predefined set of values.
+
+The Logo Title Color control is provided by the browser color control and may vary depending on the operating system or browser used. The Color control is activated on click.
 
 ![localhost_3000_blog-image-generator (1)](https://github.com/keitaroinc/blog-image-generator/assets/359855/ef0727e2-96f2-47db-a523-06dbc88663bf)
 
