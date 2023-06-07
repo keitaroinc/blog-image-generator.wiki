@@ -47,6 +47,16 @@ The Color control is provided by the browser color control and may vary dependin
 
 # Gradient
 
+The Gradient section includes controls for creating one or multiple gradients. A gradient is created by clicking on the green plus button.
+
+Each Gradient item includes controls for the gradient colors, Scale, Rotation, Opacity, Gradient Type and Blending Mode.
+
+The Color control is provided by the browser color control and may vary depending on the operating system or browser used. The Color control is activated on click.
+
+The Scale, Rotation and Opacity control are represented as range inputs. The value can be changed within a predefined set of values.
+
+The Gradient Type and Blending Mode control are represented as select inputs. The value can be changed within a predefined set of values.
+
 ![keitaroinc github io_blog-image-generator_gradient](https://github.com/keitaroinc/blog-image-generator/assets/359855/280e6013-fd8d-4e47-bba6-0176454124b9)
 
 # Icon
