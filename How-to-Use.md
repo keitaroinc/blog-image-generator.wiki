@@ -83,8 +83,12 @@ The Logo Title Color control is provided by the browser color control and may va
 
 # Aspect Ratio
 
-todo
+The Preview Section includes an Aspect Ratio control represented as a select control. The value can be changed within a predefined set of values.
+
+![Screenshot from 2023-06-07 09-35-18](https://github.com/keitaroinc/blog-image-generator/assets/359855/168c7df4-6aec-4084-8a74-b696b70d3397)
 
 # Download
 
-todo
+The Preview Section includes a Download button. The user is able two select between PNG and JPG value. The default action triggers Download PNG.
+
+![Screenshot from 2023-06-07 09-35-27](https://github.com/keitaroinc/blog-image-generator/assets/359855/27760618-53af-4630-9e3d-0aa0dc9fd2e0)
