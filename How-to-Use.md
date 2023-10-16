@@ -2,7 +2,7 @@ Blog Image Generator (BIG) by Keitaro was designed to be very easy to use.
 
 Read along if you'd like to find out more about the existing User Interface controls and all of the available options.
 
-![keitaroinc github io_blog-image-generator_](https://github.com/keitaroinc/blog-image-generator/assets/359855/84e57803-1339-4c18-86fa-2595419d890d)
+![keitaroinc github io_blog-image-generator_](https://github.com/keitaroinc/blog-image-generator/assets/359855/b41d9766-3099-421f-bed0-cd6ae1c143be)
 
 # General Information
 
@@ -15,11 +15,13 @@ The Blog Image Generator user interface is split between two main sections:
 
 The Headline section includes controls for the text content, text Size, text Color, Horizontal and Vertical Position.
 
-![keitaroinc github io_blog-image-generator_headline](https://github.com/keitaroinc/blog-image-generator/assets/359855/fa300a3e-bf68-4172-8589-804664d2ae74)
+![Screenshot 2023-10-16 at 11-11-43 Blog Image Generator by Keitaro](https://github.com/keitaroinc/blog-image-generator/assets/359855/0c8ef9bd-178b-4084-a646-44fbeb3db42c)
 
 The headline text can be modified by changing the content of the text input field.
 
 Size, Horizontal Position and Vertical Position controls are represented as range inputs. These can be modified by sliding the range point across the track. Each control is preset to a default value and the value can be changed within a predefined set of values.
+
+The Horizontal Position and Vertical Position controls also have presets for easy one-click alignment of elements within the canvas.
 
 The Color control is provided by the browser color control and may vary depending on the operating system or browser used. The Color control is activated on click. 
 
@@ -65,9 +67,11 @@ The Icon section includes controls for the icon background color and icon image.
 
 The Scale, Padding, Horizontal Position and Vertical Position controls are represented as range inputs. The value can be changed within a predefined set of values.
 
+The Horizontal Position and Vertical Position controls also have presets for easy one-click alignment of elements within the canvas.
+
 The Color control is provided by the browser color control and may vary depending on the operating system or browser used. The Color control is activated on click.
 
-![localhost_3000_blog-image-generator](https://github.com/keitaroinc/blog-image-generator/assets/359855/ea15448a-9164-4734-bd4b-a7d60d58a188)
+![Screenshot 2023-10-16 at 11-21-11 Blog Image Generator by Keitaro](https://github.com/keitaroinc/blog-image-generator/assets/359855/189f811b-0f34-4c85-85bc-d52b6c8e3f30)
 
 # Keitaro Logo
 
@@ -77,9 +81,11 @@ There is also a logo title input for adding short messages above the logo, such 
 
 The Opacity, Horizontal Position and Vertical Position controls are represented as range inputs. The value can be changed within a predefined set of values.
 
+The Horizontal Position and Vertical Position controls also have presets for easy one-click alignment of elements within the canvas.
+
 The Logo Title Color control is provided by the browser color control and may vary depending on the operating system or browser used. The Color control is activated on click.
 
-![localhost_3000_blog-image-generator (1)](https://github.com/keitaroinc/blog-image-generator/assets/359855/ef0727e2-96f2-47db-a523-06dbc88663bf)
+![Screenshot 2023-10-16 at 11-15-27 Blog Image Generator by Keitaro](https://github.com/keitaroinc/blog-image-generator/assets/359855/821426d9-bdae-4dff-a2ed-b13cbfef73d7)
 
 # Aspect Ratio
 
