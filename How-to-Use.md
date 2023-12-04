@@ -15,7 +15,7 @@ The Blog Image Generator user interface is split between two main sections:
 
 The Headline section includes controls for the text content, text Size, text Color, Horizontal and Vertical Position.
 
-![Screenshot 2023-10-16 at 11-11-43 Blog Image Generator by Keitaro](https://github.com/keitaroinc/blog-image-generator/assets/359855/0c8ef9bd-178b-4084-a646-44fbeb3db42c)
+![Screenshot 2023-12-04 at 14-12-05 Blog Image Generator by Keitaro](https://github.com/keitaroinc/blog-image-generator/assets/359855/27065159-9e3f-43a8-a83f-ddcae04784e0)
 
 The headline text can be modified by changing the content of the text input field.
 
