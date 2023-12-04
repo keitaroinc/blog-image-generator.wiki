@@ -19,7 +19,7 @@ The Headline section includes controls for the text content, text Size, text Col
 
 The headline text can be modified by changing the content of the text input field.
 
-Size, Horizontal Position and Vertical Position controls are represented as range inputs. These can be modified by sliding the range point across the track. Each control is preset to a default value and the value can be changed within a predefined set of values.
+Size, Width, Horizontal Position and Vertical Position controls are represented as range inputs. These can be modified by sliding the range point across the track. Each control is preset to a default value and the value can be changed within a predefined set of values.
 
 The Horizontal Position and Vertical Position controls also have presets for easy one-click alignment of elements within the canvas.
 
