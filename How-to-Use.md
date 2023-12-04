@@ -63,15 +63,17 @@ The Gradient Type and Blending Mode control are represented as select inputs. Th
 
 # Icon
 
-The Icon section includes controls for the icon background color and icon image. Once an image is dropped within the placeholder, the icon image controls for Scale, Padding, Horizontal Position and Vertical Position are revealed.
+The Icon section includes controls for the icon background color and icon image. Once an image is dropped within the placeholder, the icon image controls for Mask, Scale, Border, Border Type, Horizontal Position and Vertical Position are revealed.
 
-The Scale, Padding, Horizontal Position and Vertical Position controls are represented as range inputs. The value can be changed within a predefined set of values.
+The Scale, Border, Horizontal Position and Vertical Position controls are represented as range inputs. The value can be changed within a predefined set of values.
 
 The Horizontal Position and Vertical Position controls also have presets for easy one-click alignment of elements within the canvas.
 
+The Mask and Border Type controls are represented as presets for easy one-click alignment of elements within the canvas.
+
 The Color control is provided by the browser color control and may vary depending on the operating system or browser used. The Color control is activated on click.
 
-![Screenshot 2023-10-16 at 11-21-11 Blog Image Generator by Keitaro](https://github.com/keitaroinc/blog-image-generator/assets/359855/189f811b-0f34-4c85-85bc-d52b6c8e3f30)
+![Screenshot 2023-12-04 at 14-01-52 Blog Image Generator by Keitaro](https://github.com/keitaroinc/blog-image-generator/assets/359855/2ce53c59-8852-42ec-b902-d1a7d8a963fe)
 
 # Keitaro Logo
 
