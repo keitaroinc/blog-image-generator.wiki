@@ -2,7 +2,7 @@ Blog Image Generator (BIG) by Keitaro was designed to be very easy to use.
 
 Read along if you'd like to find out more about the existing User Interface controls and all of the available options.
 
-![keitaroinc github io_blog-image-generator_](https://github.com/keitaroinc/blog-image-generator/assets/359855/b41d9766-3099-421f-bed0-cd6ae1c143be)
+![image](https://github.com/keitaroinc/blog-image-generator/assets/359855/f382dd28-704d-4a83-aef3-6f0c919d1b5f)
 
 # General Information
 
@@ -88,6 +88,12 @@ The Horizontal Position and Vertical Position controls also have presets for eas
 The Logo Title Color control is provided by the browser color control and may vary depending on the operating system or browser used. The Color control is activated on click.
 
 ![Screenshot 2023-10-16 at 11-15-27 Blog Image Generator by Keitaro](https://github.com/keitaroinc/blog-image-generator/assets/359855/821426d9-bdae-4dff-a2ed-b13cbfef73d7)
+
+# Image Width
+
+![image](https://github.com/keitaroinc/blog-image-generator/assets/359855/b762c41a-52f2-4be8-a9b2-ef269cf2152c)
+
+The Preview Section includes an Image Width control represented as an input control. The value can be changed to any number of pixels. The Image Width value determines the width of the exported image file. The Image Height is calculated automatically, based on the selected Aspect Ratio.
 
 # Aspect Ratio
 
